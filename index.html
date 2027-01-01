@@ -4,115 +4,127 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Needham Best Buddies Fund</title>
-<meta name="claude:search" content="Fundraising website for the Needham High School Best Buddies chapter. It shows the $20,000 Friendship Fund goal and progress, what gifts support, gift levels, chapter photos and answers to donor questions. Bold purple, yellow, teal and orange bands with large photos. Also a donation page or campaign landing page.">
+<meta name="claude:search" content="Fundraising website for the Needham High School Best Buddies chapter, with six tabs: Home, Our story, What we do, Moments, Give and Get involved. A friendship bracelet of 40 beads shows progress to a $20,000 goal, and a gift picker shows what each amount adds. Bright purple, yellow, teal and orange sections with large photos. Also a donation or campaign site.">
 <meta name="description" content="Help Needham High School Best Buddies raise $20,000 for friendship and inclusion in Needham, Massachusetts.">
 <link rel="icon" href="photos/logo.png">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="brand" href="#top"><img src="photos/logo.png" alt="Best Buddies" width="62" height="61"><span>Needham High School</span></a>
-  <nav aria-label="Main">
-    <a href="#fund">The fund</a><a href="#supports">What it supports</a><a href="#gifts">Gift levels</a><a href="#questions">Questions</a>
-  </nav>
-  <a class="btn yellow" data-give href="#give">Give</a>
+  <a class="brand" href="#home"><img src="photos/logo.png" alt="Best Buddies" width="62" height="61"><span>Needham High School</span></a>
+  <nav aria-label="Main"><a href="#home" class="purple">Home</a><a href="#story" class="orange">Our story</a><a href="#programs" class="teal">What we do</a><a href="#moments" class="yellow">Moments</a><a href="#give" class="violet">Give</a><a href="#help" class="blue">Get involved</a></nav>
+  <a class="bar" id="bar" href="#give"><i></i><span></span></a>
 </header>
-
-<main id="main">
-<section class="hero" id="top">
-  <div class="words">
-    <h1>Help every student in Needham have a real friend at school.</h1>
-    <p>Needham High School Best Buddies brings together students with and without intellectual and developmental disabilities. We're raising $20,000 so these friendships keep going long after we graduate.</p>
-    <p class="row"><a class="btn yellow" data-give href="#give">Support the fund</a><a class="btn line" href="#supports">See what it supports</a></p>
+<main>
+<section id="home">
+  <div class="hero purple">
+    <div class="words rise"><h1>Help every student have a real friend at school.</h1>
+      <p>We're Needham High School Best Buddies. We bring together students with and without intellectual and developmental disabilities, and we're raising $20,000 to keep it going after we graduate.</p>
+      <p class="row"><a class="btn " href="#give" ><span>Support the fund</span><i></i></a><a class="btn alt" href="#story" ><span>Meet the chapter</span><i></i></a></p></div>
+    <div class="photo "><img src="photos/diversity-day.jpg" width="1320" height="1467" alt="Four students laughing and drawing together at a table on Diversity Day"></div>
   </div>
-  <img src="photos/chapter.jpg" width="1274" height="694" alt="About thirty chapter members and staff posing together in a school hallway">
-</section>
-
-<section class="fund" id="fund">
-  <div class="wrap">
-    <h2>The Friendship Fund</h2>
-    <div class="figures"><p><b id="raised">$5,500</b> <span id="raisedLabel">in gifts and pledges so far</span></p><p class="end"><b id="goal">$20,000</b> by spring 2028</p></div>
-    <div class="meter" role="img" id="meter"><i id="fill"></i></div>
-    <p class="togo"><span id="togo">$14,500</span> to go.</p>
-  </div>
-</section>
-
-<section class="growth">
-  <div class="wrap split">
-    <img src="photos/award-cake.jpg" width="1300" height="856" loading="lazy" alt="A decorated cake that reads Best Buddies MA Chapter of the Year">
-    <div>
-      <h2>From about 60 members to more than 150</h2>
-      <p>In 2025 we were named the Most Outstanding Chapter in Massachusetts. Today we run about two events a month, share lunch at school, and work with chapters in Dedham, Natick and Wellesley.</p>
-      <p>A chapter this size costs more to run, and its student leaders change every year. A lasting fund means next year's leaders don't start from zero.</p>
+  <div class="band yellow"><div class="wrap split">
+    <div class="ring" data-ring></div>
+    <div class="rise"><h2>Our friendship bracelet</h2><p class="lead">Every bead stands for $500. When all 40 are on, we've reached our goal for spring 2028.</p><p class="row"><a class="btn alt" href="#give" ><span>Add a bead</span><i></i></a></p></div>
+  </div></div>
+  <div class="band white"><div class="wrap">
+    <h2 class="rise">How you can help</h2>
+    <div class="tiles">
+      <a class="tile violet rise" href="#give"><b>Give</b><p>See what your gift adds to the bracelet.</p><i></i></a>
+      <a class="tile teal rise" href="#programs"><b>Learn what we do</b><p>Lunch groups, parties, sports nights and more.</p><i></i></a>
+      <a class="tile orange rise" href="#help"><b>Get involved</b><p>Join in, lend a hand or ask us a question.</p><i></i></a>
     </div>
-  </div>
+  </div></div>
+  <div class="band purple"><div class="wrap">
+    <h2 class="rise">Part of a global volunteer movement</h2>
+    <p class="lead rise">Best Buddies was founded in 1989 by Anthony K. Shriver. Our chapter is one piece of something very big.</p>
+    <dl class="stats"><div class="rise"><dt>4,000+</dt><dd>chapters</dd></div><div class="rise"><dt>1.5 million+</dt><dd>people served</dd></div><div class="rise"><dt>50</dt><dd>U.S. states with programs</dd></div><div class="rise"><dt>Nearly 50</dt><dd>countries</dd></div></dl>
+    <p class="src">Figures from <a href="https://www.bestbuddies.org">Best Buddies International</a>.</p>
+  </div></div>
 </section>
 
-<section class="supports" id="supports">
-  <div class="wrap">
-    <h2>What your gift supports</h2>
-    <div class="four">
-      <article><img src="photos/halloween-party.jpg" loading="lazy" alt="Four students in skeleton costumes under orange and black balloons"><h3>Events everyone can enjoy</h3><p>The Halloween Party, Sneaker Prom and Inclusive Sports Night.</p></article>
-      <article><img src="photos/table.jpg" loading="lazy" alt="Five students sitting together at a table with pizza and markers"><h3>Time together each week</h3><p>Lunch groups at school, plus meals and weekend plans with buddy groups.</p></article>
-      <article><img src="photos/conference.jpg" loading="lazy" alt="Seven people in front of a Best Buddies Leadership Conference backdrop"><h3>Student leaders</h3><p>Leadership training, and talks twice a year on disability etiquette.</p></article>
-      <article><img src="photos/diversity-day.jpg" loading="lazy" alt="Students making posters together at Diversity Day"><h3>More Needham schools</h3><p>Growing in the middle schools, with elementary schools to follow.</p></article>
+<section id="story">
+  <div class="mast orange"><div class="wrap split"><div class="rise"><h1>A chapter that more than doubled</h1><p class="lead">We grew from about 60 members to more than 150, and we're not done.</p></div><div class="photo side"><img src="photos/chapter.jpg" width="1274" height="694" alt="About thirty chapter members and staff posing together in a school hallway"></div></div></div>
+  <div class="band white"><div class="wrap split">
+    <div class="photo rise"><img src="photos/award-cake.jpg" width="1320" height="869" alt="A decorated cake that reads Best Buddies MA Chapter of the Year"></div>
+    <div class="rise"><h2>Most Outstanding Chapter in Massachusetts</h2><p class="lead">We earned that honor in 2025. It belongs to every buddy, officer, parent and teacher who showed up week after week.</p></div>
+  </div></div>
+  <div class="band teal"><div class="wrap">
+    <h2 class="rise">Where we're headed</h2>
+    <ol class="beads">
+      <li class="rise"><h3>More Needham schools</h3><p>We're growing in the middle schools, with elementary schools to follow.</p></li>
+      <li class="rise"><h3>Closer ties with our neighbors</h3><p>We share events and leadership training with chapters in Dedham, Natick and Wellesley.</p></li>
+      <li class="rise"><h3>A fund that outlasts us</h3><p>Student leaders change every year. A lasting fund means the next group doesn't start from zero.</p></li>
+    </ol>
+    <p class="row rise"><a class="btn " href="#give" ><span>See the fund</span><i></i></a></p>
+  </div></div>
+</section>
+
+<section id="programs">
+  <div class="mast teal"><div class="wrap split"><div class="rise"><h1>Friendship, week after week</h1><p class="lead">Small moments add up. Here's what a year with our chapter looks like.</p></div><div class="photo side"><img src="photos/table.jpg" width="1320" height="1093" alt="Five students sitting together at a table with pizza and markers"></div></div></div>
+  <div class="band white"><div class="wrap rows">
+    <article class="split"><div class="photo rise"><img src="photos/lunch.jpg" width="821" height="631" alt="A large group of students smiling around a cafeteria table"></div><div class="rise"><h2>Lunch and buddy groups</h2><p class="lead">We eat together at school, then keep it going with meals, hangouts and weekend plans.</p></div></article>
+    <article class="split flip"><div class="photo rise"><img src="photos/halloween-party.jpg" width="846" height="858" alt="Four students in skeleton costumes under orange and black balloons"></div><div class="rise"><h2>Parties, prom and sports</h2><p class="lead">About two events a month, including the Halloween Party, Sneaker Prom and Inclusive Sports Night.</p></div></article>
+    <article class="split"><div class="photo rise"><img src="photos/conference.jpg" width="902" height="721" alt="Seven people in front of a Best Buddies Leadership Conference backdrop"></div><div class="rise"><h2>Student leaders</h2><p class="lead">Leadership training for students, and talks twice a year on disability etiquette.</p></div></article>
+  </div></div>
+  <div class="band purple"><div class="wrap">
+    <h2 class="rise">The five Best Buddies missions</h2>
+    <p class="lead rise">Our school chapter focuses on friendship and leadership. Around the world, Best Buddies works on all five. Tap one to see what it means.</p>
+    <div class="five">
+      <details class="yellow rise" open><summary>Friendship</summary><p>One-to-one friendships between people with and without disabilities.</p></details>
+      <details class="teal rise"><summary>Jobs</summary><p>Helping people find work that pays and that they're proud of.</p></details>
+      <details class="orange rise"><summary>Leadership</summary><p>Training people to speak up, lead and advocate for themselves.</p></details>
+      <details class="violet rise"><summary>Living</summary><p>Homes where people with and without disabilities live side by side.</p></details>
+      <details class="blue rise"><summary>Family support</summary><p>Resources and community for families.</p></details>
     </div>
-  </div>
+    <p class="row rise"><a class="btn " href="https://www.bestbuddies.org" ><span>Visit bestbuddies.org</span><i></i></a></p>
+  </div></div>
 </section>
 
-<section class="gifts" id="gifts">
-  <div class="wrap">
-    <h2>Find your place in the crew</h2>
-    <p class="lead">Every gift helps bring buddies together, whatever its size.</p>
-    <ul>
-      <li><b>$5</b><span>Buddy Boost</span></li>
-      <li><b>$25</b><span>Bestie Backer</span></li>
-      <li><b>$50</b><span>Circle Builder</span></li>
-      <li><b>$75</b><span>Kindness Crew</span></li>
-      <li><b>$100</b><span>Inclusion Champ</span></li>
-      <li><b>$150</b><span>Buddy Believer</span></li>
-      <li><b>$500</b><span>Inclusion Leader</span></li>
-      <li><b>$1,000</b><span>Friendship Visionary</span></li>
-    </ul>
-  </div>
+<section id="moments">
+  <div class="mast yellow"><div class="wrap "><div class="rise"><h1>This is what you're supporting</h1><p class="lead">Tap any photo to see it bigger.</p></div></div></div>
+  <div class="band white"><div class="wrap wall"><button type="button" class="pic rise" data-cap="Making posters on Diversity Day"><img src="photos/diversity-day.jpg" width="1320" height="1467" loading="lazy" alt="Four students laughing and drawing together at a table on Diversity Day"><span>Making posters on Diversity Day</span></button><button type="button" class="pic rise" data-cap="Skeleton crew at the Halloween Party"><img src="photos/halloween-party.jpg" width="846" height="858" loading="lazy" alt="Four students in skeleton costumes under orange and black balloons"><span>Skeleton crew at the Halloween Party</span></button><button type="button" class="pic rise" data-cap="Lunch group in the cafeteria"><img src="photos/lunch.jpg" width="821" height="631" loading="lazy" alt="A large group of students smiling around a cafeteria table"><span>Lunch group in the cafeteria</span></button><button type="button" class="pic rise" data-cap="Making winter treats"><img src="photos/winter.jpg" width="1320" height="1438" loading="lazy" alt="Two friends leaning together at a craft table"><span>Making winter treats</span></button><button type="button" class="pic rise" data-cap="At the Best Buddies Leadership Conference"><img src="photos/conference.jpg" width="902" height="721" loading="lazy" alt="Seven people in front of a Best Buddies Leadership Conference backdrop"><span>At the Best Buddies Leadership Conference</span></button><button type="button" class="pic rise" data-cap="Costumes on, Halloween Party"><img src="photos/halloween-friends.jpg" width="695" height="772" loading="lazy" alt="Two friends in costume at a party"><span>Costumes on, Halloween Party</span></button><button type="button" class="pic rise" data-cap="Pizza, markers and good company"><img src="photos/table.jpg" width="1320" height="1093" loading="lazy" alt="Five students sitting together at a table with pizza and markers"><span>Pizza, markers and good company</span></button><button type="button" class="pic rise" data-cap="A night out at a local show"><img src="photos/show.jpg" width="660" height="703" loading="lazy" alt="Chapter members gathered in an auditorium after a show"><span>A night out at a local show</span></button><button type="button" class="pic rise" data-cap="The chapter together at school"><img src="photos/chapter.jpg" width="1274" height="694" loading="lazy" alt="About thirty chapter members and staff posing together in a school hallway"><span>The chapter together at school</span></button><button type="button" class="pic rise" data-cap="Celebrating our 2025 state award"><img src="photos/award-cake.jpg" width="1320" height="869" loading="lazy" alt="A decorated cake that reads Best Buddies MA Chapter of the Year"><span>Celebrating our 2025 state award</span></button></div></div>
 </section>
 
-<section class="moments" aria-label="Chapter photos">
-  <h2 class="wrap">This is what you're supporting</h2>
-  <div class="strip" tabindex="0" role="group" aria-label="Photos, scroll sideways">
-    <figure><img src="photos/lunch.jpg" loading="lazy" alt="A large group of students smiling around a cafeteria table"><figcaption>Lunch group in the cafeteria</figcaption></figure>
-    <figure><img src="photos/winter.jpg" loading="lazy" alt="Two friends leaning together at a craft table"><figcaption>Making winter treats</figcaption></figure>
-    <figure><img src="photos/halloween-friends.jpg" loading="lazy" alt="Two friends in costume at a party"><figcaption>Halloween Party</figcaption></figure>
-    <figure><img src="photos/show.jpg" loading="lazy" alt="Chapter members gathered in an auditorium after a show"><figcaption>A night out at a local show</figcaption></figure>
-  </div>
+<section id="give">
+  <div class="mast violet"><div class="wrap split top">
+    <div class="rise"><h1>Add to the bracelet</h1><p class="lead">Each bead is $500. Pick an amount to see what it does.</p>
+      <fieldset class="pick"><legend class="sr">Gift amount</legend><label><input type="radio" name="gift" id="gift5" value="5" data-name="Buddy Boost"><span><b>$5</b>Buddy Boost</span></label><label><input type="radio" name="gift" id="gift25" value="25" data-name="Bestie Backer" checked><span><b>$25</b>Bestie Backer</span></label><label><input type="radio" name="gift" id="gift50" value="50" data-name="Circle Builder"><span><b>$50</b>Circle Builder</span></label><label><input type="radio" name="gift" id="gift75" value="75" data-name="Kindness Crew"><span><b>$75</b>Kindness Crew</span></label><label><input type="radio" name="gift" id="gift100" value="100" data-name="Inclusion Champ"><span><b>$100</b>Inclusion Champ</span></label><label><input type="radio" name="gift" id="gift150" value="150" data-name="Buddy Believer"><span><b>$150</b>Buddy Believer</span></label><label><input type="radio" name="gift" id="gift500" value="500" data-name="Inclusion Leader"><span><b>$500</b>Inclusion Leader</span></label><label><input type="radio" name="gift" id="gift1000" value="1000" data-name="Friendship Visionary"><span><b>$1,000</b>Friendship Visionary</span></label></fieldset></div>
+    <div class="rise"><div class="ring" data-ring></div><p class="says" id="says" aria-live="polite"></p></div>
+  </div></div>
+  <div class="band white"><div class="wrap split top">
+    <div class="rise"><h2>Ready to help?</h2>
+      <p class="lead" id="closed">We're finalizing how gifts are received with our school, so giving isn't open here yet. Tell us you're interested and we'll reach out as soon as it is.</p>
+      <p class="lead" id="open" hidden>Gifts of every size move us closer to $20,000. Thank you for being part of this.</p>
+      <p class="row"><a class="btn " href="#give" id=giveBtn hidden><span>Give now</span><i></i></a><a class="btn " href="#help" id=contactBtn><span>Tell us you're interested</span><i></i></a></p></div>
+    <div class="rise"><h2>Questions</h2>
+      <details class="q" open><summary>Who runs the fund?</summary><p>Student leaders of Needham High School Best Buddies, with our faculty advisor, Mr. Ziman.</p></details>
+      <details class="q"><summary>Is my gift tax-deductible?</summary><p>We're confirming this with the school and will post the answer here before giving opens.</p></details>
+      <details class="q"><summary>Does my gift go to Best Buddies International?</summary><p>This campaign is for our Needham chapter. We'll post exactly who receives and holds gifts before giving opens.</p></details></div>
+  </div></div>
 </section>
 
-<section class="give" id="give">
-  <div class="wrap split">
-    <div>
-      <h2>Ready to help?</h2>
-      <p id="closed">We're finalizing how gifts are received with our school, so giving isn't open here yet. Tell us you're interested and we'll reach out as soon as it is.</p>
-      <p id="open" hidden>Gifts of every size move us closer to $20,000. Thank you for being part of this.</p>
-      <p class="row"><a class="btn purple" id="giveBtn" hidden href="#give">Give now</a><a class="btn purple" data-contact id="contactBtn" href="#contact">Tell us you're interested</a></p>
+<section id="help">
+  <div class="mast blue"><div class="wrap split"><div class="rise"><h1>There's a place for you here</h1><p class="lead">You don't need experience. You just need to show up.</p></div><div class="photo side"><img src="photos/winter.jpg" width="1320" height="1438" alt="Two friends leaning together at a craft table"></div></div></div>
+  <div class="band white"><div class="wrap">
+    <h2 class="rise">Three ways in</h2>
+    <div class="tiles">
+      <div class="tile yellow rise"><b>Students</b><p>Join a buddy group, come to lunch or help plan an event.</p></div>
+      <div class="tile teal rise"><b>Families</b><p>Come to our events, or share food, space or auction items.</p></div>
+      <div class="tile orange rise"><b>Neighbors</b><p>Follow along, spread the word and cheer us on.</p></div>
     </div>
-    <div id="questions">
-      <h2>Questions</h2>
-      <details open><summary>Who runs the fund?</summary><p>Student leaders of Needham High School Best Buddies, with our faculty advisor, Mr. Ziman.</p></details>
-      <details><summary>Is my gift tax-deductible?</summary><p>We're confirming this with the school and will post the answer here before giving opens.</p></details>
-      <details><summary>Does my gift go to Best Buddies International?</summary><p>This campaign is for our Needham chapter. We'll post exactly who receives and holds gifts before giving opens.</p></details>
-      <details><summary>Can I help without giving money?</summary><p>Yes. We welcome food for events, event space and auction items.</p></details>
-    </div>
-  </div>
+    <p class="row rise"><a class="btn " href="#help" data-contact><span>Email us</span><i></i></a><a class="btn alt" href="#help" data-ig><span>Follow on Instagram</span><i></i></a></p>
+  </div></div>
 </section>
 </main>
-
-<footer id="contact">
+<footer>
   <div class="wrap split">
-    <div><h2>Get in touch</h2><p id="mail" hidden></p><p><a data-ig href="#">@needhambestbuddies on Instagram</a></p></div>
+    <div><h2>Let's be buddies</h2><p id="mail" hidden></p><p><a data-ig href="#help">@needhambestbuddies on Instagram</a></p></div>
     <p>Needham High School Best Buddies<br>609 Webster Street<br>Needham, MA 02494</p>
   </div>
 </footer>
+<dialog id="big" aria-label="Photo"><img alt=""><p></p><button type="button">Close</button></dialog>
 <script src="settings.js"></script>
 <script src="site.js"></script>
 </body>
