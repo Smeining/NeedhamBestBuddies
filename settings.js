@@ -4,6 +4,6 @@ const SITE = {
   raised: 5500,                  // gifts and pledges together; update when Mr. Ziman confirms
   raisedLabel: "in gifts and pledges so far",
   giveLink: "",                  // paste the approved giving page here to turn on online giving
-  email: "",                     // paste the chapter's contact email here
+  email: "Seth.meininger1@gmail.com",  // where donors write
   instagram: "https://www.instagram.com/needhambestbuddies"
 };
