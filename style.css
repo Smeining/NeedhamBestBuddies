@@ -82,9 +82,10 @@ figure{margin:0}figcaption{margin-top:12px;font-size:16px;line-height:1.4}
 .beads li:nth-child(2)::before{background:var(--y)}.beads li:nth-child(3)::before{background:#b9a2ee}
 .beads p{margin-top:8px}
 
-.photo.low{aspect-ratio:.82}.photo.low img{object-position:50% 0}
+.crowd .photo{aspect-ratio:2.13}.photo.full{aspect-ratio:1.62}.photo.low{aspect-ratio:.82}.photo.low img{object-position:50% 0}
 blockquote{margin:28px 0 0;background:var(--b);border:3px solid var(--ink);border-radius:36px 36px 36px 8px;padding:24px 28px}blockquote p{font-size:20px;font-weight:700;line-height:1.4}blockquote footer{margin-top:12px;font-size:16px}
 .hero,.mast{overflow-x:clip}
+@media(min-width:901px){.split.crowd{grid-template-columns:minmax(0,.72fr) minmax(0,1.4fr)}}
 .rows{display:grid;gap:clamp(56px,8vw,110px)}.flip>.photo{order:2}
 .five{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;align-items:flex-start}
 .five details{background:var(--c);color:var(--ink);border-radius:32px;border:3px solid var(--ink)}
