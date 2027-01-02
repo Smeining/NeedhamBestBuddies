@@ -31,9 +31,9 @@ nav a[aria-current]{background:var(--c);border-color:var(--ink)}nav a.yellow[ari
 
 .js main>section:not(.on){display:none}
 /* Each color rolls up over the last one with a soft round edge */
-.band,.mast,.hero,footer{background:var(--c);position:relative}
+.band,.mast,.hero,body>footer{background:var(--c);position:relative}
 .purple.band,.purple.hero{color:#fff}
-.band,footer{margin-top:calc(var(--round)*-1);border-radius:var(--round) var(--round) 0 0;padding:clamp(60px,8vw,120px) var(--gap) calc(clamp(60px,8vw,120px) + var(--round))}
+.band,body>footer{margin-top:calc(var(--round)*-1);border-radius:var(--round) var(--round) 0 0;padding:clamp(60px,8vw,120px) var(--gap) calc(clamp(60px,8vw,120px) + var(--round))}
 .mast{padding:clamp(44px,6vw,88px) var(--gap) calc(clamp(44px,6vw,88px) + var(--round))}
 .mast h1{font-size:clamp(40px,5.8vw,80px)}
 
@@ -82,6 +82,9 @@ figure{margin:0}figcaption{margin-top:12px;font-size:16px;line-height:1.4}
 .beads li:nth-child(2)::before{background:var(--y)}.beads li:nth-child(3)::before{background:#b9a2ee}
 .beads p{margin-top:8px}
 
+.photo.low{aspect-ratio:.82}.photo.low img{object-position:50% 0}
+blockquote{margin:28px 0 0;background:var(--b);border:3px solid var(--ink);border-radius:36px 36px 36px 8px;padding:24px 28px}blockquote p{font-size:20px;font-weight:700;line-height:1.4}blockquote footer{margin-top:12px;font-size:16px}
+.hero,.mast{overflow-x:clip}
 .rows{display:grid;gap:clamp(56px,8vw,110px)}.flip>.photo{order:2}
 .five{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;align-items:flex-start}
 .five details{background:var(--c);color:var(--ink);border-radius:32px;border:3px solid var(--ink)}
@@ -110,7 +113,7 @@ dialog p{margin:14px}dialog button{font-family:inherit;font-weight:700;font-size
 .says{text-align:center;font-weight:800;font-size:21px;line-height:1.3;margin-top:26px;min-height:2.6em}
 .q{border-bottom:2px solid #bfc5ca}.q:first-of-type{margin-top:14px}.q summary{cursor:pointer;font-weight:700;padding:16px 0}.q p{padding-bottom:18px}
 
-footer{--c:var(--y);padding-bottom:60px}footer p{margin-top:12px;overflow-wrap:anywhere}
+body>footer{--c:var(--y);padding-bottom:60px}body>footer p{margin-top:12px;overflow-wrap:anywhere}
 
 @media(prefers-reduced-motion:no-preference){
 .js .rise{opacity:0;translate:0 56px;transition:opacity .9s var(--ease) var(--d,0s),translate .9s var(--ease) var(--d,0s),border-radius .5s var(--ease)}
