@@ -72,6 +72,8 @@ a.tile:hover{border-radius:36px 36px 120px 36px}a.tile:hover i{margin-left:20px;
 
 .stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:28px;margin-top:48px}
 .stats dt{font-size:clamp(34px,4vw,54px);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:var(--y)}
+figure{margin:0}figcaption{margin-top:12px;font-size:16px;line-height:1.4}
+#home figure img{object-position:50% 18%}
 .src{margin-top:36px;font-size:15px}
 
 .beads{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;position:relative}
